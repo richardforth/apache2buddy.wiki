@@ -17,8 +17,7 @@ And at that, several different versions of each OS, is taking a toll on me, I do
 If you DO report a BUG, I WILL investigate and fix it for you.
 I am not going to support the following systems, ever: 
 
-Fedora, CloudLinux, FreeBSD, Gentoo, or anything not on the list above. N
-Non LTS versions of Ubuntu
+Fedora, CloudLinux, FreeBSD, Gentoo, or anything not on the list above. No Non LTS versions of Ubuntu.
 
 Cheers
 Richard
