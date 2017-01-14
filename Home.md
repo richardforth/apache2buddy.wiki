@@ -66,16 +66,3 @@ One you have that in place, you can curl an perl it just the same:
 [2] http://www.itkonwledge.com/how-you-can-tune-apache-within-minutes-with-apache2buddy-pl/
 [3] https://www.linode.com/docs/websites/apache-tips-and-tricks/tuning-your-apache-server
   
-
-
-Debian
-
-And at that, several different versions of each OS, is taking a toll on me, I dont have the money for a full jenkins / automated Continuous Integration platform to run tests for each update, so there are greater risks of bugs.
-
-If you DO report a BUG, I WILL investigate and fix it for you.
-I am not going to support the following systems, ever: 
-
-Fedora, CloudLinux, FreeBSD, Gentoo, or anything not on the list above. No Non LTS versions of Ubuntu.
-
-Cheers
-Richard
