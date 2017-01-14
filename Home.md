@@ -42,7 +42,7 @@ I have a direct debit system set up so that the domain registration will renew a
 
       # curl -s https://github.com/richardforth/apache2buddy/blob/master/apache2buddy.pl | perl
 
-3. People use their own forks, and if you haven't already forked it for your own security, if you rely on apache2buddy, you probably should get a github account and fork this into it. Just do the occasional pull to get any updates. 
+3. People use their own forks or clones, and if you haven't already forked it or cloned it for your own security, if you rely on apache2buddy, you probably should get a github account and fork this into it. Just do the occasional pull to get any updates. 
 
 ## Why am I stopping active development?
 
