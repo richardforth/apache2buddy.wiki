@@ -4,9 +4,31 @@ I am shifting gears from active development to maintenance mode.
 
 ## This doesnt mean apache2buddy is being abandoned!
 
-It just means that, as the product is now stable, with only one outstanding feature request I want to implement, I want to call time on building into this massive thing I have to maintain.
+It just means that, as the product is now stable, with only one outstanding feature request I want to implement, I want to call time on building more and more into this massive thing I have to maintain.
 
-## Why?
+## The code base has grown exponentially since inception
+
+Heres the orginal project that i forked a long long time ago:
+https://github.com/gusmaskowitz/apachebuddy.pl --> 'there is no active development on this perl script'
+Also note how many lines of code: 1101
+
+## Now, apache2buddy.pl has a whopping 2331 lines of code!!
+
+That's a lot of development over the years, with a LOT of cool and 'killer' features. We just don't need any more.
+
+bear in mind also that in time, as operating systems mature and develop, these existing features will start to fail and need updating to support the latest operating systems and old code will need to be removed as older OSes are deprectaed and reach their end of life.
+
+Basically just maintaining the existing codebase is turning into a full time job which I do not get paid for. I will never ask for any money to maintain this, it's my baby and I love it.
+
+But like all babies they need to grow up and move out of the family home and get a real job and start making their own way in the world. I'm not exactly building SKYNET here with apache2buddy.pl, but the principal is the same, and development has to stop at some point, in the same way that parents will eventually have to stop letting their kids free-ride on them like they did the first 18 years of their lives, albeit done with loving care, its time they moved on.
+
+In that vein of thought, once the last feature has been implemented, I expect to do very little by way of maintenance, to keep it ticking over.
+
+## Are you hinting at abandonware status?
+
+As long as I am alive to breathe the air from this planet's atmosphere and I have a computer and internet connection, and github still hosts my code, then this project will never be abandoned. I will fix bugs, but NOT add any new features, beyond those required to keep it working on newer releases of operating systems I already support.
+
+## Why am I stopping active development?
 
 Active development has become a pain in recent years due to going from Red Hat Only to now supporting:
 
