@@ -2,7 +2,13 @@ Welcome to the apache2buddy wiki!
 
 I am shifting gears from active development to maintenance mode.
 
-In otherwords, the product is now stable, with only one outstanding feature request I want to implement. 
+# This doesnt mean apache2buddy is being abandoned!
+
+It just means that, as the product is now stable, with only one outstanding feature request I want to implement, I want to call time on building into this massive thing I have to maintain.
+
+# Why?
+
+ 
 
 Active development has become a pain in recent years due to going from Red Hat Only to now supporting:
 
