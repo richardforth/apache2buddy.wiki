@@ -14,7 +14,7 @@ After conflabbing with my senior tech colleagues it became very clear what was h
 
 # inheritance
 
-1. The parent process was over 200MB in size (for apache thats pretty unusual, as a normal parent PID is in the low teens of megabytes, one can only assume this customer had every module under the sun loaded at startup.
+1. The parent process was over 200MB in size (for apache thats pretty unusual) a normal parent PID is in the low teens of megabytes, one can only assume this customer had every module under the sun loaded at startup.
 
 2. In Prefork mode (the only real mode apache2buudy supports) apache forks child processes which serve the incoming requests.
 
