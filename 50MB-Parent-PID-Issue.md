@@ -57,7 +57,7 @@ So if, as you discover in your day to day operations, that apache2buddy wants to
 
 ### apache2buddy really has one job, to calculate maxclients as accurately as possible, thats it, all the other stuff is just fluff, and you can check it out by looking at its grandfather 'apachebuddy.pl', that's it primary mission, if it doesnt feel it can deliver accurate results, it wants to get out of dodge city. 
 
-If you want the fluff, the extras, the cool stuff, and are willing to understand that the calculations for maxclients and memory usage might be way off, then you can do so by specifiying 
+If you want the fluff, the extras, the cool stuff, and are willing to understand that the calculations for maxclients and memory usage might be way off, then you can do so by specifying 
 
 ### --no-check-pid
 
