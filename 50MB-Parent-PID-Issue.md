@@ -1,6 +1,6 @@
 This  explains the parent PID thing, and why the script aborts when it finds the parent PID  of apache is greater than 50 MBs, and why it's important.
 
-So, a couple of years ago I came across a server I was troubleshooting at my company, where apache2buddy was just giving some bizarre calculations, I even debugged all the code and verified there was notign wrong in my logic.
+So, a couple of years ago I came across a server I was troubleshooting at my company, where apache2buddy was just giving some bizarre calculations, I even debugged all the code and verified there was nothing wrong in my logic.
 
 ## Let me explain what we found:
 
