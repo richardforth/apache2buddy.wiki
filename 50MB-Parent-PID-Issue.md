@@ -33,7 +33,7 @@ Here we can see all the children have inherited the size of the parent, and thes
 
 (PS If anyone does know a way to fix this, please make a pull request from staging and recommend what changes need to be made - your code will need to work across |RHEL / CentOS 5, 6, 7 and Ubuntu LTS Versions, and Debian)
 
-4. A workaround was therefore added with  an arbirary, but informed limit of 50MB for the parent PID. Heres how i got to that figure:
+4. A workaround was therefore added with  an arbitrary, but informed limit of 50MB for the parent PID. Heres how i got to that figure:
 
 Most parent PID's I have seen in apache are about 16 - 25 MB, its really only the children that bloat up, as they are the workers. so I took the 25MB ad doubled it to 50MB, which should give a reasonable level of growth allowance without being insane cazy big.
 
