@@ -21,14 +21,14 @@ After conflabbing with my senior tech colleagues it became very clear what was h
 3. By the nature of a forked process, it takes on (inherits) all of the memory of the parent (though it may not actually be using it) and this is reflected in the RSS column of 'ps'. This is the data tha apache2buddy.pl uses to calculate all of the real memory usage, and it turns out there's no real way to detemine real from inherited memory, RSS is the figure to use.
 
 ### Bloated parent, inherited by children:
-
+```
 Parent (200MB+ )
 |-- Child (200MB+)
 |-- Child (200MB+)
 |-- Child (200MB+)
 |-- Child (200MB+)
 |-- Child (200MB+)
-
+```
 Here we can see all the children have inherited the size of the parent, and these calulations, can exceed the actual installed RAM and swap by several factors! This is what we were trying to address.
 
 (PS If anyone does know a way to fix this, please make a pull request from staging and recommend what changes need to be made - your code will need to work across |RHEL / CentOS 5, 6, 7 and Ubuntu LTS Versions, and Debian)
@@ -38,12 +38,12 @@ Here we can see all the children have inherited the size of the parent, and thes
 Most parent PID's I have seen in apache are about 16 - 25 MB, its really only the children that bloat up, as they are the workers. so I took the 25MB ad doubled it to 50MB, which should give a reasonable level of growth allowance without being insane cazy big.
 
 ### Normal apache parent PID sizes and child sizes:
-
+```
 Parent (16 - 25MB)
 |-- Child (25 - 200MB+)
 |-- Child (25 - 200MB+)
 |-- Child (25 - 200MB+)
-
+```
 
 In this case, it is normal the the children are using lots of memory, because they are working, and this is expected behaviour, the parent is quite small, and the children inherit a small footprint from the parent, but then grow in size as they are utilised (typically mod_php causing much of the bloat, but whatever, its normal.
 
