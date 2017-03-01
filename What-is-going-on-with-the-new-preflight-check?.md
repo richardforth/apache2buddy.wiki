@@ -4,9 +4,7 @@ You see I was getting a lot of random issues raised about things not working and
 
 If you're running a server that is not in one of these locales, the script now gracefully detects this and exits. the only way to fix it is to either:
 
-1. Fix your locale (export LC_ALL=en_US)
-
-or
+1. Fix your locale (export LC_ALL=en_US) or
 
 2. Clone my repository, and write apache2buddy to work in your specific locale. You'd need to check it runs properly and catches any words we grep for such as LISTEN, in your native language.
 
