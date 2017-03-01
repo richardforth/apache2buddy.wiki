@@ -6,7 +6,7 @@ If you're running a server that is not in one of these locales, the script now g
 
 1. Fix your locale (export LC_ALL=en_US) or
 
-2. Clone my repository, and write apache2buddy to work in your specific locale. You'd need to check it runs properly and catches any words we grep for such as LISTEN, in your native language.
+2. Clone  / Fork my repository, and write apache2buddy to work in your specific locale. You'd need to check it runs properly and catches any words we grep for such as LISTEN, in your native language.
 
 I've decided that I can't possibly write and maintain a script in several different languages, and I leave it up to the power of opensource, and you the reader to be empowered to make it work for you, in your own locale.
 
