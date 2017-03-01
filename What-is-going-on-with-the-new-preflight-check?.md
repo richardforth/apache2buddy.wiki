@@ -11,3 +11,5 @@ If you're running a server that is not in one of these locales, the script now g
 I've decided that I can't possibly write and maintain a script in several different languages, and I leave it up to the power of opensource, and you the reader to be empowered to make it work for you, in your own locale.
 
 Note that changes to locale support will NOT go upstream unless that locale is an english speaking one, like in issue #137 for example.
+
+EDIT: Yes I did someone in Brazil a favour before and this new check breaks that, you'll see on line 740 the word OUÇA. This was a long time ago before i decided that this would be a thing, I don't know what Locale it was, but its a relic left in the code. I still don't plan to offer support for systems running in any other languages / locales.
