@@ -1,6 +1,6 @@
 Ok, so yes, theres a new pre-flight check, it is rather annoying I know, but it's meant to be.
 
-You see I was getting a lot of random issues raised about things not working and after much troubleshooting, these issues came down to locale based problems, because the script is written in the standard programnming language of american english, naturally, the assumption is that all our production servers are in either en-US, en_GB or en_AU.
+You see I was getting a lot of random issues raised about things not working and after much troubleshooting, these issues came down to locale based problems, because the script is written in the standard programnming language of american english, naturally, the assumption is that all our production servers are in either en_US, en_GB or en_AU.
 
 If you're running a server that is not in one of these locales, the script now gracefully detects this and exits. the only way to fix it is to either:
 
