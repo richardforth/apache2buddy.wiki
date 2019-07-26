@@ -59,12 +59,12 @@ So if, as you discover in your day to day operations, that apache2buddy wants to
 
 If you want the fluff, the extras, the cool stuff, and are willing to understand that the calculations for maxclients and memory usage might be way off, then you can do so by specifying 
 
-### --no-check-pid
+```--no-check-pid```
 
 as a command line option.
 
 with a curl and perl method, you need to specify an extra dash after the 'perl' otherwise linux thinks your asking it to call perl --no-check-pid:
 
-curl -sL https://raw.githubusercontent.com/richardforth/apache2buddy/master/apache2buddy.pl | perl - --no-check-pid
+```curl -sL https://raw.githubusercontent.com/richardforth/apache2buddy/master/apache2buddy.pl | perl - --no-check-pid```
 
 
