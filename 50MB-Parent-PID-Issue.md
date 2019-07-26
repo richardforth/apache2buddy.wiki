@@ -65,6 +65,6 @@ as a command line option.
 
 with a curl and perl method, you need to specify an extra dash after the 'perl' otherwise linux thinks your asking it to call perl --no-check-pid:
 
-# curl -sL apache2buddy.pl | perl - --no-check-pid
+curl -sL https://raw.githubusercontent.com/richardforth/apache2buddy/master/apache2buddy.pl | perl - --no-check-pid
 
 
