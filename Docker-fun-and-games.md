@@ -1,8 +1,8 @@
 ### Placeholder
 
-Ive recently started working on a CICD Pipeine for apache2buddy using docker images on the buid agent, but im runnign into an issue where i get a division by zero error inside the docker container when analysing memory usage.
+I've recently started working on a CICD Pipeline for apache2buddy using docker images on the build agent, but I'm running into an issue where I get a division by zero error inside the docker container when analyzing memory usage.
 
 
 ## Backstory
 
-I seem to recall fixing this several years ago by adding a certain capability using --cap-add something. However this isn't documented anywhere in my notes. 
+I seem to recall fixing this several years ago by adding a certain capability using --cap-add=something. However this something isn't documented anywhere in my notes. 
