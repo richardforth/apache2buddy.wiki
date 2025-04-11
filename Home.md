@@ -2,7 +2,7 @@
 
 ## Hoping to move this back to maintained status
 
-I've been away for a while, a lot has changed, we now have AI which I didnt have before, but I lost my Jenkins environemnt, I'm working on building that back up and working on smashing through the Issues tracker.
+I've been away for a while, a lot has changed, we now have AI which I didnt have before, but I lost my Jenkins environment, I'm working on building that back up and working on smashing through the Issues tracker.
 
 ## Whats in scope:
 
