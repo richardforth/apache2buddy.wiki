@@ -1,104 +1,58 @@
-# Welcome to the apache2buddy wiki!
+# Welcome to the apache2buddy wiki! (2025 update)
 
-I am shifting gears from active development to maintenance mode.
+## Hoping to move this back to maintained status
 
-## This doesnt mean apache2buddy is being abandoned!
+I've been away for a while, a lot has changed, we now have AI which I didnt have before, but I lost my Jenkins environemnt, I'm working on building that back up and working on smashing through the Issues tracker.
 
-It just means that, as the product is now stable, with only one outstanding feature request I want to implement, I want to call time on building more and more into this massive behemothotic (is that a word?) thing I have to maintain.
+## Whats in scope:
 
-## The code base has grown exponentially since inception
+1. Updating the perl to mordernise it a bit where I can, without breaking its universality (Thats why I need Jenkins)
+2. getting rid of Deprecated Python and bringing it back to pure Perl (OS Detection)
+3. Adding new Distros, removing Outdated ones (dont worry the option to override will still be there)
 
-Heres the orginal project that i forked a long long time ago:
-https://github.com/gusmaskowitz/apachebuddy.pl --> 'there is no active development on this perl script'
-Also note how many lines of code: 1101
+## Whats out of scope
 
-## Now, apache2buddy.pl has a whopping 2331 lines of code!!
+1. I'll never support anything other than apache running in worker mode with mod_php
+2. PHP-FPM 
+3. Event and Worker Mode, aand any other modes other than prefork
 
-That's a lot of development over the years, with a LOT of cool and 'killer' features Ive added to boot. We just don't need any more.
+## Why was it abandoned?
 
-Bear in mind also that in time, as operating systems mature and develop, these existing features will start to fail and need updating or deprecating or removing or rewriting completely to support the latest operating systems and old code will need to be removed as older OSes are deprecated and reach their end of life.
+Ok truth be told, I maintained this heavily while I worked at an MSP, where we supported LAMP (mpm_prefork and mod_php), then I was at rick of redundancy and moved on, and the world also moved on, I realised people had largelt stopped using prefork mode and mod_php and thatred switching to event or worker modes and php-fpm, which are just different beasts, and well beyond the scope of a tool like apache2buddy.
 
-Basically just maintaining the existing codebase is turning into a full time job which I do not get paid for. I will never ask for any money to maintain this, it's my baby and I love it.
+## Why are you picking it back up again?
 
-But like all babies they need to grow up and move out of the family home and get a real job and start making their own way in the world. I'm not exactly building SKYNET here with apache2buddy.pl, but the principal is the same, and development has to stop at some point, in the same way that parents will eventually have to stop letting their kids free-ride on them like they did the first 18 years of their lives, albeit done with loving care, its time they moved on.
+Selfish reasons, if i am honest. I want to get into DevOps, I already Dev, and already Ops (Senior System Administrator), but I still dont really do DevOps. So Im re-igniting my passion for Jenkins, and this is the biggest project I have, with the larest requirement for testing, in fact, when apachebuddy.pl (the daddy to apachy2buddy.pl) was first developed, it only supported RedHat. Those of you willing to show your age, will remember the reason an remit for apache2buddy.pl to be born was to add support for Ubuntu and Debian systems (hence - apache2 buddy - if you see what I did there), however it now supports many other systems and more need to be added (Bitnami, Gentoo, Rocky, AlmaLinux) so much so that I can no longer test it by hand, like I used to - Im reliant on CI/CD tools like Jenkins to help me pass all the tests.
 
-In that vein of thought, once the last feature has been implemented, I expect to do very little by way of maintenance, to keep it ticking over.
+## Priorities
 
-## Are you hinting at abandonware status?
+The Number One priority for me right now is to rebuild the Jenkins, get the pipeline going again, see whats breaking, and add issue trackers for those fix and get the CURRENT pipeline to pass, and then work my way through the issue Tracker.
 
-As long as I am alive to breathe the air from this planet's atmosphere and I have a computer and internet connection, and github still hosts my code, then this project will never be abandoned. I will fix bugs, but NOT add any new features, beyond those required to keep it working on newer releases of operating systems I already support.
+This serves three purposes:
 
-## Inheritance
+1. Help me improve my CI/CD skills
+2. Refresh my Perl Knowledge
+3. Get apache2buddy.pl back to MAINTAINED status.
 
-I expect that many people will have cloned this repository before I kark it like the parrot from Monty Python, and you'll know when I've shaken off my mortal coil when the domain apache2buddy.pl is up for grabs.
+## What about the domain? Is that coming back?
 
-Basically I wanted to get some domain security and planned register or renew apache2buddy.pl for 10 years, however it turns out that .pl domains can only be renewed or registered for 1 year at a time[4].
+The domain is gone. You can still use curl-pipe-to-perl but you need to use the command / GitHub url given in the readme, which is in my opinion much safer, as I was never quite comfortable with the curl-pipe-to-perl on the apache2buddy.pl domain - as root - I mean, it seemed quite cute back in the early 2010's but then typosquatting became a thing and one wrong typo could get you root compromised  ... so yeah...nahhhh dont do that.
 
-I have a direct debit system set up so that the domain registration will renew automatically through my bank, but this is only going to be good for as long as my account stays open, as soon as the bank account liquidates and things start to shutdown, the DD with fail, and the domain will not be renewed. I expect at that point one of two things will happen:
+Also im pleased the domain is gone, because it was costing me actual money each year to maintain / renew (and no i could'nt buy a 10 year domain registration, it had to be renewed annually - at quite a cost!).
 
-1. One of you good people will do the right thing and buy up the domain, and point it at your OWN fork of this project, and do the right thing by maintaining the code for future generations.
+I'll run Jenkins on a local Vagrant VM so I only pay for elecricity while its running, it wont be on all the time. So It wont cost me real money liek the domain did.
 
-2. The domain will be used for something else or nothing at all, and instead people will just curl this repo directly, like this:
+## Have you ever thought about Patreon? Buy Me a Coffee / Go Fund Me etc..
 
-      # curl -s https://github.com/richardforth/apache2buddy/blob/master/apache2buddy.pl | perl
+Yes, but look, this is free / opensource software (free as in freedon), I never intended to monetise it, so it also happens to be free as in beer and I don't know how the tax works, unless I do some research and set up a Business or Foundation to take the funding or something, to separate it from my own personal income, then most of it is going to go straight to the taxman in income tax rather than keep the lights on.
 
-3. People use their own forks or clones, and if you haven't already forked it or cloned it for your own security, if you rely on apache2buddy, you probably should get a github account and fork this into it. Just do the occasional pull to get any updates. 
+Sending me money is just going to create a tax headache. So thank you though, but keep your money. Just appreciate that I have a day job and a life and it just takes time. 
 
-## Why am I stopping active development?
+## Can I (the reader) contribute?
 
-Active development has become a pain in recent years due to going from Red Hat Only to now supporting:
+YES! You can fork this, and make pull requests (from staging), once I get Jenkins back up and running, I'll set up the CI/CD pipeline to do the tests, and I'll approve an merge into the main (master) branch. A lof of repos now use main as the main branch, but this repo is very old and still uses master as its main branch, I only merge from staging into master after the tests have passed.
 
-RHEL (5, 6, 7)
-CentOS 5, 6, 7)
-Scientific (5, 6, 7)
-Ubuntu (12.04 LTS, 14.04 LTS and 16.04 LTS)
-Debian (maybe 5, but definately 6, 7, 8)
-
-# ...thats a whopping 15 OSes! 
-
-I mean, its getting silly.
-
-
-# Financing
-
-I have never done this for any profit, nor gained a penny from it, its a labour of love, that I began about 5 years ago, but it has grown to such a size that I now almost need a full Jenkins  / Continuous Integration provider to run all these tests. I freely gave my spare time to wite this code, and the domain costs me real money to renew each year. With no income generated for it, the production costs are impossible to justify, and hence the bugs.
-
-I've ironed out most of the bugs now but I am sure there will still be some I havent detected yet, and rest assured if you report any issues, I will look into them and fix bugs, put please...
-
-# ...no more feature requests
-
-Seriously, I've done all the things I wanted to do related to apache, and its now pretty much the defacto too for apache troublshooting and tuning on the internet[1][2][3]. Note I didnt pay anyone for these reviews, they happened organically.
-
-# No more operating systems
-
-I've had requests to support different operating systems such as CloudLinux and Fedora, and I have had to push back, the main reason is the amount of testing that is already involved, 15 Operating Systems, and one person. I cant possibly test on all these without an expensive Jenkins setup I also don't have access to CloudLinux or Fedora images in my cloud account that i use to run all my test server deployments (I can spin them up and run manual tests and then delete them for pennies), it very time consuming.
-
-You may be fooled into thinking that adding and IF statement to detect the OS as Fedora or CloudLinux, makes it supported, because you can make it run now instead of exiting out.
-
-# The truth is... 
-
-Each OS that is added to the supported list, is another operating system I have to test it against multiple versions of. So I'm calling time, further to this, Fedora is a desktop operating system, its not what i would consider enterprise class, because its so bleeding edge. Now, apache2buddy does run on RHEL / CentOS / Scientific 7, so the compatibility is there, but fedora is SO bleeding edge (in fact its red hat's Test Bed for future versions of RHEL, like RHEL 8 for example), that I cant really trust apache2buddy to run, and I don't have it as a choosable flavour to build from.
-
-The same with CloudLinux, I don't even know what that is, I'm sticking to the mainstream, enterprise class, stable, Long Term Support Linuxes, and I will not be adding any Plans to support anythgin other than RHEL (and Enterprise derivatives), Ubuntu, and Debian.
-
-# Finally the beauty of open source
-
-While I know my lack of active development or lack of support for random distros outside the above, the coool think is that youre totally allowed to clone this repo and make your OWN changes, you can even upload it to your own github repos (forking) and maintain your own copy with your own specific requirements.
-
-the only downside is you dont get to use my domain, but you can use your own, for example you can set up a subdomain redirector like this:
-
-apache2buddy.joebloggs.com -> https://raw.githubusercontent.com/joebloggs/apache2buddy/master/apache2buddy.pl
-
-One you have that in place, you can curl an perl it just the same:
-
- 
-    # curl -sL apache2buddy.joebloggs.com | perl
-
-## Magic!
-
-# Now y'all have a great day and thank you for using my apache2buddy tool!
-
-## Sources:
+## Publicity:
 
 [1] http://www.techrepublic.com/article/how-to-tune-apache-in-seconds-with-apache2buddy-pl/
 [2] http://www.itkonwledge.com/how-you-can-tune-apache-within-minutes-with-apache2buddy-pl/
